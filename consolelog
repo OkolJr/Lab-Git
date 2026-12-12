@@ -1,0 +1,80 @@
+hopium@debian ~/Documents (master)> mkdir LabFive
+hopium@debian ~/Documents (master)> cd LabFive
+hopium@debian ~/D/LabFive (master)> git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Initialized empty Git repository in /home/hopium/Documents/LabFive/.git/
+hopium@debian ~/D/LabFive (master)> git add .
+hopium@debian ~/D/LabFive (master)> git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   lab.cpp
+
+hopium@debian ~/D/LabFive (master)> git commit -m "Initial commit"
+[master (root-commit) 1543aae] Initial commit
+ 1 file changed, 30 insertions(+)
+ create mode 100644 lab.cpp
+hopium@debian ~/D/LabFive (master)> git branch -M main
+
+hopium@debian ~/D/LabFive (main)> git log
+commit 1543aae8313fa08f61e67b49229224d56a05b38d (HEAD -> main)
+Author: OkolJt <ibrahim.060308@gmail.com>
+Date:   Sat Dec 12 09:57:19 2026 +0200
+
+    Initial commit
+hopium@debian ~/D/LabFive (main)> git remote add origin https://github.com/OkolJr/Lab-Git.git
+hopium@debian ~/D/LabFive (main)> git remote -v
+origin	https://github.com/OkolJr/Lab-Git.git (fetch)
+origin	https://github.com/OkolJr/Lab-Git.git (push)
+hopium@debian ~/D/LabFive (main)> git push -u origin main
+
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 473 bytes | 473.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/OkolJr/Lab-Git.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+hopium@debian ~/D/LabFive (main)> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+hopium@debian ~/D/LabFive (main)> git diff
+hopium@debian ~/D/LabFive (main)> mkfil README.md
+fish: Unknown command: mkfil
+hopium@debian ~/D/LabFive (main) [127]> mkfile README.md
+fish: Unknown command: mkfile
+hopium@debian ~/D/LabFive (main) [127]> touch README.md
+hopium@debian ~/D/LabFive (main)> vim README.md
+hopium@debian ~/D/LabFive (main)> git diff
+hopium@debian ~/D/LabFive (main)> git add .
+hopium@debian ~/D/LabFive (main)> git commit -m "Add README.md"
+
+[main 644a76e] Add README.md
+ 1 file changed, 3 insertions(+)
+ create mode 100644 README.md
+hopium@debian ~/D/LabFive (main)> git push
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 334 bytes | 334.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/OkolJr/Lab-Git.git
+   1543aae..644a76e  main -> main
+hopium@debian ~/D/LabFive (main)> 
